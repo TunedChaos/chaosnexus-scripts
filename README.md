@@ -1,3 +1,5 @@
+<img src="./assets/banner.png" alt="ChaosNexus Scripts Banner" />
+
 # ChaosNexus Scripts
 
 Shared Rhai plugins and libraries consumed by **ChaosNexus Anvil**.
